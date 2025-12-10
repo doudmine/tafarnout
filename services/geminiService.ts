@@ -1,9 +1,20 @@
 import { GoogleGenAI, GenerateContentResponse } from "@google/genai";
 
-// Initialize the Gemini Client
-// Note: In a real production app, you might proxy this through a backend to hide the key,
-// but for this frontend-only demo, we use the environment variable directly.
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+// Get API key from environment variable
+const API_KEY = process.env.API_KEY || process.env.GEMINI_API_KEY;
+
+// Lazily initialize the Gemini Client only when needed and API key is available
+let ai: GoogleGenAI | null = null;
+
+const getAI = (): GoogleGenAI | null => {
+  if (!API_KEY) {
+    return null;
+  }
+  if (!ai) {
+    ai = new GoogleGenAI({ apiKey: API_KEY });
+  }
+  return ai;
+};
 
 const MODEL_NAME = 'gemini-2.5-flash';
 
@@ -17,8 +28,14 @@ If asked about location, say you are located at "123 Boulevard Hassan II, Agadir
 `;
 
 export const sendMessageToGemini = async (history: { role: 'user' | 'model', text: string }[], message: string): Promise<string> => {
+  const aiClient = getAI();
+  
+  if (!aiClient) {
+    return "I'm currently unavailable. The bakery chat assistant requires an API key to be configured. Please contact the shop directly!";
+  }
+  
   try {
-    const chat = ai.chats.create({
+    const chat = aiClient.chats.create({
       model: MODEL_NAME,
       config: {
         systemInstruction: SYSTEM_INSTRUCTION,
@@ -34,6 +51,6 @@ export const sendMessageToGemini = async (history: { role: 'user' | 'model', tex
     return response.text || "I'm busy kneading dough right now! Please ask again in a moment.";
   } catch (error) {
     console.error("Error communicating with the AI Baker:", error);
-    return "Opps, I spilled the flour! My connection is a bit spotty. Please try again.";
+    return "Oops, I spilled the flour! My connection is a bit spotty. Please try again.";
   }
 };
