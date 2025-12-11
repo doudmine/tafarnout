@@ -26,10 +26,11 @@ export const IMAGES = {
     specialOfferCake: "https://images.unsplash.com/photo-1562777717-dc6984f65a63?q=80&w=1000&auto=format&fit=crop",
 
     // About Teaser - The Baker image
-    theBaker: "https://images.unsplash.com/photo-1556217477-d325251ece38?q=80&w=800&auto=format&fit=crop",
+    // TODO: Replace with your actual baker image, e.g., "/images/the-baker.jpg"
+    theBaker: "/images/amina-1.jpg",
 
     // Amina (founder) portrait
-    aminaPortrait: "https://images.unsplash.com/photo-1583332130317-330100341395?q=80&w=1000&auto=format&fit=crop",
+    aminaPortrait: "/images/amina-2.jpg",
 
     // Chat widget Amina avatar
     aminaAvatar: "https://picsum.photos/seed/bakeramina/100/100",
