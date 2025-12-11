@@ -1056,7 +1056,7 @@ const AboutPage = () => {
               <div className="relative">
                 <img src={IMAGES.aminaPortrait} alt="Amina Baker" className="rounded-3xl w-full h-[600px] object-cover" />
                 <div className={`absolute bottom-6 bg-white p-4 rounded-xl shadow-lg max-w-xs ${language === 'ar' ? 'right-6' : 'left-6'}`}>
-                  <p className="font-serif text-lg font-bold text-tafarnout-dark">Amina El Fassi</p>
+                  <p className="font-serif text-lg font-bold text-tafarnout-dark">Amina Elshafei</p>
                   <p className="text-xs text-stone-500">{t.about.founderRole}</p>
                 </div>
               </div>

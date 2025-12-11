@@ -13,7 +13,7 @@ export const IMAGES = {
     heroBackground: "https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=2672&auto=format&fit=crop",
 
     // Page backgrounds
-    menuBackground: "https://images.unsplash.com/photo-1556217477-d325251ece38?q=80&w=2000&auto=format&fit=crop",
+    menuBackground: "/images/boulangerie.jpg",
     galleryBackground: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=2000&auto=format&fit=crop",
     contactBackground: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=2000&auto=format&fit=crop",
     aboutBackground: "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?q=80&w=2000&auto=format&fit=crop",
@@ -57,7 +57,7 @@ export const IMAGES = {
         croissantLayers: "https://images.unsplash.com/photo-1519340333755-56e9c1d04579?q=80&w=800&auto=format&fit=crop",
         breadShelf: "https://images.unsplash.com/photo-1612203985729-70726954388c?q=80&w=800&auto=format&fit=crop",
         shopFront: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800&auto=format&fit=crop",
-        tafarnoutBread: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800&auto=format&fit=crop",
+        tafarnoutBread: "/images/tafarnout.jpg",
         servingCustomers: "https://images.unsplash.com/photo-1583332130317-330100341395?q=80&w=800&auto=format&fit=crop",
         chocolateTart: "https://images.unsplash.com/photo-1551529834-525807d6b4f3?q=80&w=800&auto=format&fit=crop",
     },
@@ -75,17 +75,17 @@ export const IMAGES = {
     // MENU ITEMS (Product Images)
     // ============================================
     products: {
-        traditionalTafarnout: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800&auto=format&fit=crop",
-        msamen: "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?q=80&w=800&auto=format&fit=crop",
-        gazelleHorns: "https://images.unsplash.com/photo-1579372786545-d24232daf58c?q=80&w=800&auto=format&fit=crop",
+        traditionalTafarnout: "/images/tafarnout.jpg",
+        msamen: "/images/msemen-bread.jpg",
+        gazelleHorns: "/images/gazeel-horns.jpg",
         croissant: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop",
-        raspberryTartlet: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800&auto=format&fit=crop",
-        mintTea: "https://images.unsplash.com/photo-1576092762791-dd9e2220abd1?q=80&w=800&auto=format&fit=crop",
-        painAuChocolat: "https://images.unsplash.com/photo-1530610476181-d8ce89b0b2f4?q=80&w=800&auto=format&fit=crop",
-        chebakia: "https://images.unsplash.com/photo-1618436329929-9e08635d46e0?q=80&w=800&auto=format&fit=crop",
-        noussNouss: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?q=80&w=800&auto=format&fit=crop",
-        batbout: "https://images.unsplash.com/photo-1601025838621-9c65d308c065?q=80&w=800&auto=format&fit=crop",
-        chocolateTart: "https://images.unsplash.com/photo-1551529834-525807d6b4f3?q=80&w=800&auto=format&fit=crop",
+        raspberryTartlet: "/images/raspberry-tart.jpg",
+        mintTea: "/images/atay.jpg",
+        painAuChocolat: "/images/viennoiserie.jpg",
+        chebakia: "/images/chebakia.jpg",
+        noussNouss: "/images/nouss-nouss.jpeg",
+        batbout: "/images/batbout.jpg",
+        chocolateTart: "/images/Royal-chocolat.jpg",
         orangeJuice: "https://images.unsplash.com/photo-1613478223719-2ab802602423?q=80&w=800&auto=format&fit=crop",
     },
 };
