@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { sendMessageToGemini } from '../services/geminiService';
+import { IMAGES } from '../images';
 import { ChatMessage } from '../types';
 import { Send, X, MessageCircle, Loader2 } from 'lucide-react';
 
@@ -54,7 +55,7 @@ export const ChatWidget: React.FC = () => {
           <div className="bg-tafarnout-primary p-4 flex justify-between items-center text-white">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center overflow-hidden">
-                 <img src="https://picsum.photos/seed/bakeramina/100/100" alt="Amina" className="object-cover w-full h-full" />
+                <img src={IMAGES.aminaAvatar} alt="Amina" className="object-cover w-full h-full" />
               </div>
               <div>
                 <h3 className="font-serif font-bold text-lg">Amina</h3>
@@ -71,11 +72,10 @@ export const ChatWidget: React.FC = () => {
             {messages.map((msg, idx) => (
               <div key={idx} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                 <div
-                  className={`max-w-[80%] p-3 rounded-2xl text-sm ${
-                    msg.role === 'user'
+                  className={`max-w-[80%] p-3 rounded-2xl text-sm ${msg.role === 'user'
                       ? 'bg-tafarnout-primary text-white rounded-br-none'
                       : 'bg-white border border-stone-200 text-tafarnout-dark rounded-bl-none shadow-sm'
-                  }`}
+                    }`}
                 >
                   {msg.text}
                 </div>
